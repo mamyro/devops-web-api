@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/devops")
 def devops():
-    return {"message": "Hello DevOps!"}
+    return {"message": "Hello DevOps! Version 2"}
 
 @app.get("/health")
 def health():
@@ -12,7 +12,7 @@ def health():
 
 @app.get("/version")
 def version():
-    return {"version": "1.0.0"}
+    return {"version": "2.0.0"}
 
 @app.get("/ready")
 def ready():

@@ -6,7 +6,7 @@ client = TestClient(app)
 def test_devops():
     response = client.get("/devops")
     assert response.status_code == 200
-    assert response.json() == {"message": "Hello DevOps!"}
+    assert response.json() == {"message": "Hello DevOps! Version 2"}
 
 def test_health():
     response = client.get("/health")
@@ -21,7 +21,7 @@ def test_ready():
 def test_version():
     response = client.get("/version")
     assert response.status_code == 200
-    assert response.json() == {"version": "1.0.0"}
+    assert response.json() == {"version": "2.0.0"}
 
 def test_nonexistent():
     response = client.get("/nonexistent")
